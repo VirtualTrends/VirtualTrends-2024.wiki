@@ -15,7 +15,8 @@ Asistentes:
  * Ponce, Dalma Florencia.
 
 **Confirmación de Miembros y Continuidad como Grupo**
-Durante esta reunión, confirmamos la composición del equipo y la continuidad del grupo. La mayoria de los miembros reafirmaron su compromiso con el proyecto y la colaboración mutua para alcanzar los objetivos establecidos. 
+Durante esta reunión, confirmamos la composición del equipo y la continuidad del grupo. La mayoria de los miembros reafirmaron su compromiso con el proyecto y la colaboración mutua para alcanzar los objetivos establecidos.
+ 
 **Miembros que no continuan en el grupo**
  * Meneses Julián
  * Osorio Duarte Cintia (quien solo cursa emprededurismo)
@@ -42,12 +43,86 @@ Estos lineamientos y estructuras reflejan el compromiso del equipo para mantener
 
 ### Dailies
 
+### DIA 1 - Creación de la Organización y Configuración Inicial
 
-### DIA 1
+Reunion mediante meet el dia 12/04/2024
+
+**Creación de la Organización en GitHub**
+
+En la reunión de hoy, se confirmó la creación exitosa de la organización en GitHub destinada a nuestro proyecto. Este paso es fundamental para centralizar la gestión de todos los repositorios relacionados y facilitar la colaboración entre los miembros del equipo.
+
+**Inclusión de Miembros al Repositorio**
+
+Se procedió a incluir a todos los miembros del equipo en la organización. Cada miembro ahora tiene acceso a los repositorios.
+
+**Configuración de Repositorios**
+
+Se han creado y configurado los repositorios necesarios para el desarrollo del proyecto. Estos repositorios están ahora listos para recibir las contribuciones de los miembros del equipo.
+
+Este es un resumen de los principales logros y configuraciones realizados durante nuestra reunión daily, marcando un inicio organizado y eficiente de nuestro proyecto.
+
+### DIA 2 - Evaluación de la Condición Actual del Proyecto
+
+Reunion mediante meet el dia 14/04/2024
+
+Durante nuestra reunión daily, realizamos una evaluación detallada de la condición actual del proyecto. Este análisis nos permitió identificar el progreso alcanzado hasta el momento y destacar las áreas que requieren mayor atención o ajustes para mantenernos en el camino hacia los objetivos establecidos.
+
+
+### DIA 3 - Discusión de Puntos de Mejora para los Proyectos Web y Móvil
+
+Reunion mediante meet el dia 19/04/2024
+
+Durante la reunión daily de hoy, el equipo se centró en discutir y evaluar los puntos de mejora identificados en ambos proyectos, el sitio web y la aplicación móvil. Este análisis es crucial para asegurar la calidad y la funcionalidad óptima de nuestras plataformas.
+
+**Mejoras en el Sitio Web:**
+- **Interfaz de Usuario:** Se identificaron oportunidades para mejorar la interfaz de usuario para hacerla más intuitiva y accesible.
+- **Catalogo de productos:** Se discutieron estrategias para agregar y mejorar el catalogo de productos.
+- **Direccionar a Aplicacion Móvil:** Se propuso formas de direccionar el sitio we a la aplicacion movil.
+
+**Mejoras en la Aplicación Móvil:**
+- **Integración de Funcionalidades:** Se planteó la necesidad de mejorar el CRUD para garantizar una experiencia de usuario fluida.
+- **Usabilidad:** Se discutió la posibilidad de revisar y mejorar la navegabilidad y usabilidad de la aplicación para asegurar que sea fácil de usar para todos los usuarios.
+
+
+### DIA 4 - Definición de Tareas para Cada Miembro del Equipo
+
+Reunion mediante meet el dia 27/04/2024
+
+**Asignación de Tareas**
+En la reunión daily de hoy, el equipo se centró en definir y asignar tareas específicas a cada miembro para garantizar el avance coordinado y eficiente de nuestro proyecto. Una de las tareas clave establecidas fue la creación de ramas personales en el repositorio para facilitar un flujo de trabajo organizado y minimizar conflictos de integración.
+
+**Objetivos de las Tareas**
+Las tareas asignadas buscan promover un ambiente de trabajo donde cada miembro del equipo pueda contribuir de manera efectiva sin interferir en el progreso de los demás. Estableciendo estas tareas, nuestro equipo espera:
+- **Mejorar la Organización:** Asegurar que cada miembro tiene un espacio claro y definido para desarrollar sus asignaciones.
+- **Reducir Conflictos:** Minimizar los conflictos de código al tener un flujo de trabajo bien estructurado para la integración de cambios.
+- **Optimizar el Tiempo de Desarrollo:** Permitir que los miembros del equipo trabajen de manera más autónoma y eficiente, optimizando así los tiempos de desarrollo y revisión.
+
+**Compromiso del Equipo**
+
+Cada miembro del equipo se comprometió a seguir las directrices establecidas y a comunicar activamente cualquier desafío o cambio que pudiera afectar el plan de trabajo. Este compromiso es esencial para mantener la productividad y la calidad del proyecto en su máximo nivel.
+
+Este enfoque disciplinado y estructurado hacia la asignación y ejecución de tareas es fundamental para el éxito continuado de nuestro proyecto.
 
 
 ### Retrospective meeting
 
+**Asistentes:** Jonatan Acuña, Aisha Amaya, Carla Antonini, Agostina Maria Fiore, Dalma Florencia Ponce.
+
+**Puntos Clave:**
+
+- **Confirmación de Continuidad:** Confirmación de la composición del equipo y compromiso continuo.
+- **Miembros que no continúan:** Julián Meneses, Cintia Osorio Duarte.
+- **Normas de Trabajo en Equipo:**
+  - No hacer push directo a `main`.
+  - Crear ramas grupales por sprint y ramas auxiliares según sea necesario.
+  - Uso exclusivo de la rama personal y la grupal por cada miembro.
+  - Implementar `git restore` para gestionar cambios.
+  - Objetivo de al menos cuatro commits por integrante por sprint.
+  - Roles específicos asignados para cubrir todas las áreas del proyecto.
+
+**Conclusiones**
+La retrospectiva subraya la importancia de la organización, la colaboración efectiva y la adaptabilidad ante cambios. Las prácticas establecidas apuntan a un desarrollo eficiente y de alta calidad del proyecto.
+El equipo ha tenido un buen comienzo en este primer sprint, completando la mayoría de los objetivos establecidos. Se han identificado algunos aspectos que se pueden mejorar en el próximo sprint. El equipo está comprometido a trabajar en conjunto para mejorar en estas áreas y alcanzar los objetivos del proyecto.
 
 ## Sprint 1
 
