@@ -18,11 +18,11 @@ Para mejorar la experiencia del usuario y la precisión en las medidas, hemos de
 Virtual Trends combina tecnología avanzada con un enfoque centrado en el usuario para ofrecer una experiencia de compra única y personalizada.
 
 ## Nuestro Equipo de Desarrollo
-- **Acuña, Jonatan Ezequiel**
-- **Amaya, Aisha Jennifer**
-- **Antonini, Carla Gisele**
-- **Fiore, Agostina Maria**
-- **Ponce, Dalma Florencia**
+- **Acuña, Jonatan Ezequiel**: Desarrollador
+- **Amaya, Aisha Jennifer**: Desarrolladora
+- **Antonini, Carla Gisele**: Diseñadora, Scrum Master y Desarrolladora
+- **Fiore, Agostina Maria**: Desarrolladora
+- **Ponce, Dalma Florencia**: Desarrolladora
 
 
 ## Bases y Lineamientos del Trabajo Cooperativo
