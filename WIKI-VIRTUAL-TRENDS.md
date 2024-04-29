@@ -106,6 +106,8 @@ Este enfoque disciplinado y estructurado hacia la asignación y ejecución de ta
 
 ### Retrospective meeting
 
+Reunion mediante meet el dia 28/04/2024
+
 **Asistentes:** Jonatan Acuña, Aisha Amaya, Carla Antonini, Agostina Maria Fiore, Dalma Florencia Ponce.
 
 **Puntos Clave:**
