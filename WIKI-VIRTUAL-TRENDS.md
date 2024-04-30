@@ -103,7 +103,9 @@ Cada miembro del equipo se comprometió a seguir las directrices establecidas y 
 
 Este enfoque disciplinado y estructurado hacia la asignación y ejecución de tareas es fundamental para el éxito continuado de nuestro proyecto.
 
-### DIA 5 - 29/04/2024
+### DIA 5 - Daily + retrospective
+
+Reunion mediante meet el di 29/04/2024
 
 Reunión para probar Docker. Descagar (Pull) de imagenes. Pruebas para correr imagenes descargadas. Abrir, detener y eliminar contenedores.
 Se revisaron opciones de instalación por problemas de recursos en algunas computadoras que no permitían inicializar Docker Desktop.
@@ -113,7 +115,7 @@ Se comenzará con la tarea inicial de Dockerizar la aplicación del sitio para q
 
 ### Retrospective meeting
 
-Reunion mediante meet el dia 28/04/2024
+Reunion mediante meet el dia 29/04/2024
 
 **Asistentes:** Jonatan Acuña, Aisha Amaya, Carla Antonini, Agostina Maria Fiore, Dalma Florencia Ponce.
 
