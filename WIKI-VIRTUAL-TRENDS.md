@@ -110,21 +110,9 @@ Reunion mediante meet el dia 28/04/2024
 
 **Asistentes:** Jonatan Acuña, Aisha Amaya, Carla Antonini, Agostina Maria Fiore, Dalma Florencia Ponce.
 
-**Puntos Clave:**
-
-- **Confirmación de Continuidad:** Confirmación de la composición del equipo y compromiso continuo.
-- **Miembros que no continúan:** Julián Meneses, Cintia Osorio Duarte.
-- **Normas de Trabajo en Equipo:**
-  - No hacer push directo a `main`.
-  - Crear ramas grupales por sprint y ramas auxiliares según sea necesario.
-  - Uso exclusivo de la rama personal y la grupal por cada miembro.
-  - Implementar `git restore` para gestionar cambios.
-  - Objetivo de al menos cuatro commits por integrante por sprint.
-  - Roles específicos asignados para cubrir todas las áreas del proyecto.
-
-**Conclusiones**
-La retrospectiva subraya la importancia de la organización, la colaboración efectiva y la adaptabilidad ante cambios. Las prácticas establecidas apuntan a un desarrollo eficiente y de alta calidad del proyecto.
 El equipo ha tenido un buen comienzo en este primer sprint, completando la mayoría de los objetivos establecidos. Se han identificado algunos aspectos que se pueden mejorar en el próximo sprint. El equipo está comprometido a trabajar en conjunto para mejorar en estas áreas y alcanzar los objetivos del proyecto.
+
+Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales: https://ideaboardz.com/for/Sprint%200/5268239
 
 ## Sprint 1
 
