@@ -103,6 +103,13 @@ Cada miembro del equipo se comprometió a seguir las directrices establecidas y 
 
 Este enfoque disciplinado y estructurado hacia la asignación y ejecución de tareas es fundamental para el éxito continuado de nuestro proyecto.
 
+### DIA 5 - 29/04/2024
+
+Reunión para probar Docker. Descagar (Pull) de imagenes. Pruebas para correr imagenes descargadas. Abrir, detener y eliminar contenedores.
+Se revisaron opciones de instalación por problemas de recursos en algunas computadoras que no permitían inicializar Docker Desktop.
+Se resolvió iniciar Sprint1 el día miércoles 1 de mayo (día feriado) porque todos los integrantes podrán asistir.
+
+Se comenzará con la tarea inicial de Dockerizar la aplicación del sitio para que el resto pueda correr la aplicación de forma dockerizada.
 
 ### Retrospective meeting
 
@@ -115,6 +122,8 @@ El equipo ha tenido un buen comienzo en este primer sprint, completando la mayor
 Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales: https://ideaboardz.com/for/Sprint%200/5268239
 
 ## Sprint 1
+
+
 
 
 ## Sprint 2
