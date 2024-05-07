@@ -125,6 +125,20 @@ Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sp
 
 ## Sprint 1
 
+### Dailies
+
+### DIA 1 - Delegación de actividades en el website
+
+Reunión mediante meet el día 06/05/2024
+
+**Organización en GitHub**
+
+En esta jornada se especificaron lineamientos en github, como evitar hacer push a la rama main sin probar previamente el código formulado, para evitar inconvenientes durante el desarrollo del trabajo. 
+
+**División de tareas**
+
+Se repartieron las tareas entre los desarrolladores para actualizar la pagina web. 
+
 
 
 
