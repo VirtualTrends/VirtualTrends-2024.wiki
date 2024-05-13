@@ -139,7 +139,15 @@ En esta jornada se especificaron lineamientos en github, como evitar hacer push 
 
 Se repartieron las tareas entre los desarrolladores para actualizar la pagina web. 
 
+**Revisión de las tareas realizadas**
+
+Reunión para integrar diferencias en el desarrollo del proyecto. Cambios y pruebas con diferentes motores de bases de datos.
+Revisión de la administración del sitio para integrar nuevos cambios
+
 
 
 
 ## Sprint 2
+
+### DIA 1 - Delegación de actividades en el website
+Se revisa la documentación y registro correcto en GitHub de US, Sprint y Wiki del Sprint1
