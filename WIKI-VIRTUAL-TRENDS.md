@@ -139,12 +139,17 @@ En esta jornada se especificaron lineamientos en github, como evitar hacer push 
 
 Se repartieron las tareas entre los desarrolladores para actualizar la pagina web. 
 
-**Revisión de las tareas realizadas**
+
+### DIA 1 -  Revisión de las tareas realizadas
 
 Reunión para integrar diferencias en el desarrollo del proyecto. Cambios y pruebas con diferentes motores de bases de datos.
 Revisión de la administración del sitio para integrar nuevos cambios
 
 
+### DIA 2- Revisión de las tareas realizadas por bloqueos en los integrantes 
+
+
+### DIA 3- Revisión de las tareas realizadas. Se dieron de baja algunos integrantes del proyecto.
 
 
 ## Sprint 2
