@@ -149,7 +149,8 @@ Revisión de la administración del sitio para integrar nuevos cambios
 ### DIA 2- Revisión de las tareas realizadas por bloqueos en los integrantes 
 
 
-### DIA 3- Revisión de las tareas realizadas. Se dieron de baja algunos integrantes del proyecto.
+### DIA 3- Revisión de las tareas realizadas. 
+Se dieron de baja algunos integrantes del proyecto.
 
 
 ## Sprint 2
