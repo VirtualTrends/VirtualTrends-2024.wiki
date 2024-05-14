@@ -138,11 +138,11 @@ Asistentes:
 Durante esta reunión, confirmamos la composición del equipo y la continuidad del grupo. Los miembros reafirmaron su compromiso con el proyecto y la colaboración mutua para alcanzar los objetivos establecidos.
  
 
-## Objetivos:
-*Trabajar en el redireccionamiento desde la website hacia la app mobile.
-*Dockerizacion de la website.
-*Actualizacion de la vista de carrito.
-*Agregar mayor cantidad de productos a la página web.
+### Objetivos:
+* Trabajar en el redireccionamiento desde la website hacia la app mobile.
+* Dockerizacion de la website.
+* Actualizacion de la vista de carrito.
+* Agregar mayor cantidad de productos a la página web.
 
 ### Dailies
 
