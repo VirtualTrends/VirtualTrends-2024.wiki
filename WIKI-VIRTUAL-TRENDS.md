@@ -8,10 +8,10 @@ Espacio dedicado a las reuniones grupales del equipo de desarrollo de Virtual Tr
 Reunion mediante meet el dia 10/04/2024
 
 Asistentes:
- * Acuña, Jonatan , 
- * Amaya, Aisha, 
- * Antonini, Carla, 
- * Fiore, Agostina Maria
+ * Acuña, Jonatan.
+ * Amaya, Aisha.
+ * Antonini, Carla.
+ * Fiore, Agostina Maria.
  * Ponce, Dalma Florencia.
 
 **Confirmación de Miembros y Continuidad como Grupo**
@@ -124,6 +124,25 @@ El equipo ha tenido un buen comienzo en este primer sprint, completando la mayor
 Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales: https://ideaboardz.com/for/Sprint%200/5268239
 
 ## Sprint 1
+###Planing
+Reunión con el equipo de trabajo el día 06-05-2024
+
+Asistentes:
+ * Acuña, Jonatan , 
+ * Amaya, Aisha, 
+ * Antonini, Carla, 
+ * Fiore, Agostina Maria
+ * Ponce, Dalma Florencia.
+
+**Confirmación de Miembros y Continuidad como Grupo**
+Durante esta reunión, confirmamos la composición del equipo y la continuidad del grupo. Los miembros reafirmaron su compromiso con el proyecto y la colaboración mutua para alcanzar los objetivos establecidos.
+ 
+
+##Objetivos:
+Trabajar en el redireccionamiento desde la website hacia la app mobile.
+Dockerizacion de la website.
+Actualizacion de la vista de carrito.
+Agregar mayor cantidad de productos a la página web.
 
 ### Dailies
 
@@ -152,6 +171,9 @@ Revisión de la administración del sitio para integrar nuevos cambios
 ### DIA 3- Revisión de las tareas realizadas. 
 Se dieron de baja algunos integrantes del proyecto.
 
+**Miembros que no continuan en el grupo**
+ * Acuña, Jonatan.
+ * Amaya, Aisha.
 
 ### RETROSPICTIVE
 
@@ -160,5 +182,5 @@ https://ideaboardz.com/for/RETROSPECTIVE%20VT/5279558
 
 ## Sprint 2
 
-### DIA 1 - Delegación de actividades en el website
+### DIA 1 - Delegación de actividades en la app mobile
 Se revisa la documentación y registro correcto en GitHub de US, Sprint y Wiki del Sprint1
