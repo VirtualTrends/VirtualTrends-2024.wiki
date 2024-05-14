@@ -169,13 +169,15 @@ Revisión de la administración del sitio para integrar nuevos cambios
 
 
 ### DIA 3- Revisión de las tareas realizadas. 
+
+### DIA 4- Reestructuración de tareas y priorización de las asignada
 Se dieron de baja algunos integrantes del proyecto.
 
 **Miembros que no continuan en el grupo**
  * Acuña, Jonatan.
  * Amaya, Aisha.
 
-### RETROSPICTIVE
+### RETROSPCTIVE
 
 https://ideaboardz.com/for/RETROSPECTIVE%20VT/5279558
 
