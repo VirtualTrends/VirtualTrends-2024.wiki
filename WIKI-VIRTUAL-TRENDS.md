@@ -124,7 +124,7 @@ El equipo ha tenido un buen comienzo en este primer sprint, completando la mayor
 Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales: https://ideaboardz.com/for/Sprint%200/5268239
 
 ## Sprint 1
-###Planing
+### Planing
 Reunión con el equipo de trabajo el día 06-05-2024
 
 Asistentes:
@@ -138,7 +138,7 @@ Asistentes:
 Durante esta reunión, confirmamos la composición del equipo y la continuidad del grupo. Los miembros reafirmaron su compromiso con el proyecto y la colaboración mutua para alcanzar los objetivos establecidos.
  
 
-##Objetivos:
+## Objetivos:
 *Trabajar en el redireccionamiento desde la website hacia la app mobile.
 *Dockerizacion de la website.
 *Actualizacion de la vista de carrito.
