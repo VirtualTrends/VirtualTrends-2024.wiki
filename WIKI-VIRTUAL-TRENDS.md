@@ -139,10 +139,10 @@ Durante esta reunión, confirmamos la composición del equipo y la continuidad d
  
 
 ##Objetivos:
-Trabajar en el redireccionamiento desde la website hacia la app mobile.
-Dockerizacion de la website.
-Actualizacion de la vista de carrito.
-Agregar mayor cantidad de productos a la página web.
+*Trabajar en el redireccionamiento desde la website hacia la app mobile.
+*Dockerizacion de la website.
+*Actualizacion de la vista de carrito.
+*Agregar mayor cantidad de productos a la página web.
 
 ### Dailies
 
