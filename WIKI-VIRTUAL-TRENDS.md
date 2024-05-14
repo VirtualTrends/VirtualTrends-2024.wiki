@@ -153,6 +153,11 @@ Revisión de la administración del sitio para integrar nuevos cambios
 Se dieron de baja algunos integrantes del proyecto.
 
 
+### RETROSPICTIVE
+
+https://ideaboardz.com/for/RETROSPECTIVE%20VT/5279558
+
+
 ## Sprint 2
 
 ### DIA 1 - Delegación de actividades en el website
