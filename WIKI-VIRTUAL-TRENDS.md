@@ -146,7 +146,9 @@ Durante esta reunión, confirmamos la composición del equipo y la continuidad d
 
 ### Dailies
 
-### DIA 1 - Delegación de actividades en el website
+### DIA 1 - 
+
+Delegación de actividades en el website
 
 Reunión mediante meet el día 06/05/2024
 
@@ -170,29 +172,37 @@ Se avanza sobre SCRIPTING para incorporar en un archiv **-sh** comandos de PYtho
 Se decide trabajan con variables en un archivo .env para proteger el contenido de las variables de entorno.
 
 
-### DIA 2- Revisión de las tareas realizadas por bloqueos en los integrantes. Los integrantes no pueden configurar el entorno ni levantar el proyecto para realizar las tareas de front y back. Tampoco pueden tomar tareas con docker.
+### DIA 2- 
+Revisión de las tareas realizadas por bloqueos en los integrantes. Los integrantes no pueden configurar el entorno ni levantar el proyecto para realizar las tareas de front y back. Tampoco pueden tomar tareas con docker.
 Se ofrecen tareas suplementarias pero no se aceptan 
 
 
 ### DIA 3- Revisión de las tareas no realizadas para redistribución entre las integrantes que completaron sus tareas.
 
-Se dieron de baja algunos integrantes del proyecto.
+
+### DIA 4- 
+Reestructuración de tareas y priorización de las asignadas. Se dedice comenzar con el trabajo de revisión de Django Panel Admin para correcto funcionamiento de la conexión.
+
+### DIA 5- 
+Uma vez probado el funcionamiento de mysql se comienzan los trabajos en prueba con sqlite3 (además de mySQL) para poder trabajar con doble conexion según el entorno de trabajo (produccion o desarrollo)
+
+### DIA 6 - 
+Se comienzan tareas de TESTING manual, se realiza el template para comenzar con los casos de prueba
+
+### DIA 7 - 
+Reunión para pruebas sobre el sistema web. Se dedide avanzar sobre cambios en el carrito comenzando desde el frontend.
+
+
+### DIA 8 -  S
+Se decicen hacer correcciones de frontend para presentación en ceremonia
+
+Sobre el final del sprint se dieron de baja los siguientes integrantes del proyecto.
 
 **Miembros que no continuan en el grupo**
  * Acuña, Jonatan.
  * Amaya, Aisha.
  * Dalma, Ponce
 
-### DIA 4- Reestructuración de tareas y priorización de las asignadas. Se dedice comenzar con el trabajo de revisión de Django Panel Admin para correcto funcionamiento de la conexión.
-
-### DIA 5- UNa vez probado el funcionamiento de mysql se comienzan los trabajos en prueba con sqlite3 (además de mySQL) para poder trabajar con doble conexion según el entorno de trabajo (produccion o desarrollo)
-
-### DIA 6 - Se comienzan tareas de TESTING manual, se realiza el template para comenzar con los casos de prueba
-
-### DIA 7 - Reunión para pruebas sobre el sistema web. Se dedide avanzar sobre cambios en el carrito comenzando desde el frontend.
-
-
-### DIA 8 -  Se decicen hacer correcciones de frontend para presentación en ceremonia
 
 
 ### RETROSPECTIVE EN HERRAMIENTA ideaboardz
