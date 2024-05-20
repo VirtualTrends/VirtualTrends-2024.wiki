@@ -7,3 +7,6 @@ CAPTURA DE PARTE DEL ARCHIVO ACTUAL
 
 
 ![image](https://github.com/VirtualTrends/VirtualTrends-2024/assets/63260839/c152e671-fe33-4c18-9b3e-c4e42215a663)
+
+
+![image](https://github.com/VirtualTrends/VirtualTrends-2024/assets/63260839/9df7ddee-8462-49f1-90b3-5cbd7e98c4e8)
