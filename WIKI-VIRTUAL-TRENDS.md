@@ -163,21 +163,39 @@ Se repartieron las tareas entre los desarrolladores para actualizar la pagina we
 
 Reunión para integrar diferencias en el desarrollo del proyecto. Cambios y pruebas con diferentes motores de bases de datos.
 Revisión de la administración del sitio para integrar nuevos cambios
+Se comienza a estudiar DOCKER y DESPLIEGUE para realizarlo con nuestra aplicación
+Se investiga sobre configuraciones de infraestructura para distinguir entre ENTORNOS DE DESARROLLO Y PRODUCCION
+
+Se avanza sobre SCRIPTING para incorporar en un archiv **-sh** comandos de PYthon
+Se decide trabajan con variables en un archivo .env para proteger el contenido de las variables de entorno.
 
 
-### DIA 2- Revisión de las tareas realizadas por bloqueos en los integrantes 
+### DIA 2- Revisión de las tareas realizadas por bloqueos en los integrantes. Los integrantes no pueden configurar el entorno ni levantar el proyecto para realizar las tareas de front y back. Tampoco pueden tomar tareas con docker.
+Se ofrecen tareas suplementarias pero no se aceptan 
 
 
-### DIA 3- Revisión de las tareas realizadas. 
+### DIA 3- Revisión de las tareas no realizadas para redistribución entre las integrantes que completaron sus tareas.
 
-### DIA 4- Reestructuración de tareas y priorización de las asignada
 Se dieron de baja algunos integrantes del proyecto.
 
 **Miembros que no continuan en el grupo**
  * Acuña, Jonatan.
  * Amaya, Aisha.
+ * Dalma, Ponce
 
-### RETROSPCTIVE
+### DIA 4- Reestructuración de tareas y priorización de las asignadas. Se dedice comenzar con el trabajo de revisión de Django Panel Admin para correcto funcionamiento de la conexión.
+
+### DIA 5- UNa vez probado el funcionamiento de mysql se comienzan los trabajos en prueba con sqlite3 (además de mySQL) para poder trabajar con doble conexion según el entorno de trabajo (produccion o desarrollo)
+
+### DIA 6 - Se comienzan tareas de TESTING manual, se realiza el template para comenzar con los casos de prueba
+
+### DIA 7 - Reunión para pruebas sobre el sistema web. Se dedide avanzar sobre cambios en el carrito comenzando desde el frontend.
+
+
+### DIA 8 -  Se decicen hacer correcciones de frontend para presentación en ceremonia
+
+
+### RETROSPECTIVE EN HERRAMIENTA ideaboardz
 
 https://ideaboardz.com/for/RETROSPECTIVE%20VT/5279558
 
@@ -185,4 +203,4 @@ https://ideaboardz.com/for/RETROSPECTIVE%20VT/5279558
 ## Sprint 2
 
 ### DIA 1 - Delegación de actividades en la app mobile
-Se revisa la documentación y registro correcto en GitHub de US, Sprint y Wiki del Sprint1
+Se revisa la documentación y registro correcto en GitHub de US, Sprint y Wiki del Sprint1. Se decide continuar con webSIte para incorporar el desarrollo de DOcker del sprint1 al trabajo funcional actual
