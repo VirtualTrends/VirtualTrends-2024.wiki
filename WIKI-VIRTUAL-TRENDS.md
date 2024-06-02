@@ -193,7 +193,7 @@ Se comienzan tareas de TESTING manual, se realiza el template para comenzar con 
 Reunión para pruebas sobre el sistema web. Se dedide avanzar sobre cambios en el carrito comenzando desde el frontend.
 
 
-### DIA 8 -  S
+### DIA 8 -  
 Se decicen hacer correcciones de frontend para presentación en ceremonia
 
 Sobre el final del sprint se dieron de baja los siguientes integrantes del proyecto.
@@ -213,4 +213,32 @@ https://ideaboardz.com/for/RETROSPECTIVE%20VT/5279558
 ## Sprint 2
 
 ### DIA 1 - Delegación de actividades en la app mobile
-Se revisa la documentación y registro correcto en GitHub de US, Sprint y Wiki del Sprint1. Se decide continuar con webSIte para incorporar el desarrollo de DOcker del sprint1 al trabajo funcional actual
+Se realiza verificacion del estado de la aplicacion para sumar las modificaciones y las nuevas historias de usuarios sobre mejoras en torno a mensajes y accesibilidad
+Se agrega rama develop por corrección en sprint previo sobre branching de parte del profesor Alvaro.
+
+
+### DIA 2
+Se revisa la documentación del sprint para tareas y registro correcto en GitHub de US, Sprint y Wiki del Sprint1. 
+Se deciden pulir aspectos menores de web site y reparten tareas del área
+
+
+
+### DIA 3
+Ante fallas en las dependencias se modifican y actualizan las mismas para poder correr completo el proyecto. SE emula y se anotan defectos para registrar en Testing (Mobile)
+
+
+### DIA 4
+
+Se revisa el modulo para incoporar redirección a Web y se asigna pantalla a trabajar en UX UI y mobile
+
+
+### DIA 5
+
+Se comienza a trabajar en admin para incorporar logueo por administración
+
+### DIA 6
+
+Se actualiza el documento de requerimientos con las modificaciones en pantallas e historias de usuarios sobre mobile
+
+### DIA 7
+Se repasan los aspectos faltantes del sprint sobre la base de rubricas
