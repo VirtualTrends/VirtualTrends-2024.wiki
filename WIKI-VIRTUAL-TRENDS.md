@@ -212,6 +212,24 @@ https://ideaboardz.com/for/RETROSPECTIVE%20VT/5279558
 
 ## Sprint 2
 
+Planing
+Reunión con el equipo de trabajo el día 20-05-2024
+
+Asistentes:
+
+Antonini, Carla,
+Fiore, Agostina Maria
+
+Confirmación de miembros y continuidad como grupo durante esta reunión, confirmamos la composición del equipo y la continuidad del grupo. Los miembros reafirmaron su compromiso con el proyecto y la colaboración mutua para alcanzar los objetivos establecidos.
+
+Objetivos:
+Agregar pantalla sobre el e-commerce (website) a modo de relación con la app mobile
+Realizar casos de testing en la app mobile
+Actualización de la vista de carrito.
+
+
+Dailies
+
 ### DIA 1 - Delegación de actividades en la app mobile
 Se realiza verificacion del estado de la aplicacion para sumar las modificaciones y las nuevas historias de usuarios sobre mejoras en torno a mensajes y accesibilidad
 Se agrega rama develop por corrección en sprint previo sobre branching de parte del profesor Alvaro.
