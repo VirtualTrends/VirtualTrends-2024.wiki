@@ -217,15 +217,15 @@ Reunión con el equipo de trabajo el día 20-05-2024
 
 Asistentes:
 
-Antonini, Carla,
-Fiore, Agostina Maria
+* Antonini, Carla,
+* Fiore, Agostina Maria
 
 Confirmación de miembros y continuidad como grupo durante esta reunión, confirmamos la composición del equipo y la continuidad del grupo. Los miembros reafirmaron su compromiso con el proyecto y la colaboración mutua para alcanzar los objetivos establecidos.
 
 Objetivos:
 Agregar pantalla sobre el e-commerce (website) a modo de relación con la app mobile
 Realizar casos de testing en la app mobile
-Actualización de la vista de carrito.
+Agregar la función ver turnos por parte del usuario
 
 
 Dailies
