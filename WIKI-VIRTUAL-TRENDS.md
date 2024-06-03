@@ -260,3 +260,6 @@ Se actualiza el documento de requerimientos con las modificaciones en pantallas 
 
 ### DIA 7
 Se repasan los aspectos faltantes del sprint sobre la base de rubricas
+
+RETROSPECTIVE EN HERRAMIENTA ideaboardz 
+https://ideaboardz.com/for/Retrospective%20Sprint%202/5297350 
